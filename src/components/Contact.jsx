@@ -55,7 +55,7 @@ function Contact() {
     {
       label: "LinkedIn",
       valeur: "linkedin.com/in/atanase-gabin-ateba",
-      lien: "https://linkedin.com/in/atanase-gabin-ateba",
+      lien: "https://www.linkedin.com/in/atanase-gabin-ateba-b79211393?utm_source=share_via&utm_content=profile&utm_medium=member_android",
       icon: <LinkedinIcon />,
       target: "_blank"
     }

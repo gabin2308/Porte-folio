@@ -46,11 +46,23 @@ const projets = [
     lien: "https://github.com/gabin2308/Youtube"
   },
   {
-    titre: "App Ambassade",
-    description: "Système d'information et de suivi des étudiants camerounais résidant en France. Focus sur la sécurité et la centralisation.",
+    titre: "Sigesacam",
+    description: "Système de gestion des stagiaires du service culturel de l'Ambassade de la République du Cameroun en France.",
     stack: ["Flask", "React", "JWT", "Tailwind"],
+    lien: "https://sigesacam-frontend.onrender.com"
+  },
+  {
+    titre: "StackWise",
+    description: "Mon site vitrine personnel, conçu pour présenter mes compétences et projets de manière interactive et moderne.",
+    stack: ["React", "Flask", "Tailwind CSS", "FastAPI", "PostgreSQL"],
     lien: "#"
   },
+  {
+    titre: "EventHub",
+    description: "Application de gestion d'événements permettant aux utilisateurs de créer, gérer et s'inscrire à des événements en ligne.",
+    stack: ["React", "Flask", "FastAPI", "PostgreSQL", "Docker"],
+    lien: "#"
+  }
 ]
 
 function Projets() {

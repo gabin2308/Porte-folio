@@ -181,8 +181,12 @@ const ChevronIcon = ({ isOpen }) => (
 const projets = [
   { id: "sae-colis", titre: "SAE Colis", techs: ["React", "Flask", "SQLite", "Tailwind CSS", "JavaScript", "Python"] },
   { id: "starfish", titre: "Starfish", techs: ["Spring Boot", "Java", "PostgreSQL", "Maven"] },
+  { id: "stackwise", titre: "StackWise", techs: ["React", "Flask", "FastAPI", "PostgreSQL", "Docker"] },
   { id: "jupiter5", titre: "SAES401 Jupiter 5", techs: ["PHP", "MySQL"] },
-  { id: "ambassade", titre: "Application Ambassade", techs: ["React", "Flask", "Tailwind CSS"] }
+  { id: "ambassade", titre: "Sigesacam", techs: ["React", "Flask", "Tailwind CSS","Render","CI/CD"] },
+  { id: "resto", titre: "Resto", techs: ["React", "Flask", "Tailwind CSS", "SQLite"] },
+  { id: "eventhub", titre: "EventHub", techs: ["React", "Flask", "FastAPI", "PostgreSQL", "Docker"] },
+  { id: "portfolio", titre: "Portfolio", techs: ["React", "Tailwind CSS"] },
 ]
 
 const stack = [
@@ -193,11 +197,13 @@ const stack = [
       { nom: "Vite", niveau: 75, description: "Setup et configuration de projets React/Vite avec proxy et variables d'environnement." },
       { nom: "Tailwind CSS", niveau: 85, description: "Utilisé dans tous mes projets récents pour des interfaces responsives et modernes." },
       { nom: "JavaScript", niveau: 78, description: "Maîtrise des concepts ES6+, async/await, fetch et manipulation du DOM." },
+      { nom: "Flutter", niveau: 45, description: "Développement d'applications mobiles cross-platform avec Dart." },
     ]
   },
   {
     categorie: "Backend",
     techs: [
+      {nom: "FastAPI", niveau: 85, description: "Framework moderne pour créer des APIs rapides et performantes avec Python."},
       { nom: "Flask", niveau: 90, description: "Framework principal. Architecture Blueprint + Service + DAO sur tous mes projets Python." },
       { nom: "Spring Boot", niveau: 65, description: "Utilisé pour le projet Starfish avec Leaflet, MockMvc et gestion d'exceptions globales." },
       { nom: "Node.js", niveau: 60, description: "Exercices progressifs sur fs, async/await et création d'APIs avec Express." },
@@ -220,6 +226,7 @@ const stack = [
       { nom: "Java", niveau: 70, description: "Utilisé avec Spring Boot et Android. Maîtrise de la POO et des annotations Spring." },
       { nom: "PHP", niveau: 70, description: "Développement MVC, PDO, CAS auth et génération de PDF avec la librairie TCPDF." },
       { nom: "Kotlin", niveau: 55, description: "Développement Android avec ViewBinding et architecture moderne de layouts." },
+      { nom: "Dart", niveau: 45, description: "Langage utilisé pour le développement d'applications mobiles avec Flutter." },
     ]
   },
   {
@@ -230,6 +237,9 @@ const stack = [
       { nom: "VS Code", niveau: 90, description: "Éditeur principal avec extensions sur-mesure et configuration avancée." },
       { nom: "Postman", niveau: 75, description: "Tests unitaires et d'intégration d'APIs REST sur tous mes projets backend." },
       { nom: "Maven", niveau: 60, description: "Gestion du cycle de vie et des dépendances sur les projets Spring Boot." },
+      { nom: "Docker", niveau: 50, description: "Conteneurisation d'applications pour un déploiement simplifié et reproductible." },
+      { nom: "CI/CD", niveau: 45, description: "Mise en place de pipelines d'intégration et de déploiement continu pour automatiser les tests et le déploiement." },
+      {nom: "Render", niveau: 80, description: "Plateforme cloud pour déployer mes applications web et backend avec facilité."}
     ]
   },
   {

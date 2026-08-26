@@ -81,8 +81,8 @@ function Contact() {
         {/* Bouton Télécharger le CV */}
         <div className="shrink-0">
           <a
-            href="/CV_ATEBA_ATANASE_GABIN_BUT2_Informatique.pdf"
-            download="CV_ATEBA_ATANASE_GABIN_BUT2_Informatique.pdf"
+            href="/CV_ATEBA_ATANASE_GABIN_BUT2_Informatique.pdf-5.pdf"
+            download="CV_ATEBA_ATANASE_GABIN_BUT2_Informatique_Alternance.pdf"
             className="inline-flex items-center text-xs font-mono font-bold uppercase tracking-wider px-5 py-3.5 bg-gradient-to-r from-purple-600 to-indigo-600 text-white rounded-xl shadow-lg hover:from-purple-500 hover:to-indigo-500 transition-all duration-300 hover:-translate-y-1"
           >
             <DownloadIcon />
